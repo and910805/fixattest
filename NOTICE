@@ -1,0 +1,21 @@
+FixAttest
+Offline evidence review for one release artifact
+
+Original FixAttest software, documentation and the RowTotals example
+are distributed under the Apache License, Version 2.0. See LICENSE.
+
+The property-sorting test in tests/test_profile.py uses the example in
+RFC 8785, JSON Canonicalization Scheme (JCS), Section 3.2.3, by
+A. Rundgren, B. Jordan and S. Erdtman.
+https://www.rfc-editor.org/rfc/rfc8785.html#section-3.2.3
+
+Copyright (c) 2020 IETF Trust and the persons identified as the document
+authors. All rights reserved. The RFC is subject to BCP 78 and the
+IETF Trust Legal Provisions in effect on its publication date.
+https://trustee.ietf.org/license-info/
+
+The SPDX inventory uses CC0-1.0 for its metadata. External Python
+distributions are referenced separately and retain their own license
+and notice files. See THIRD_PARTY.md for source links, package-level
+terms, vendored components and the two setuptools NOTICE files.
+The project does not claim ownership of external works or standards.

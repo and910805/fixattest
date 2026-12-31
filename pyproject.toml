@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixattest"
+version = "1.0.0rc2"
+description = "Check signed QA evidence for one exact release artifact offline"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY.md"]
+requires-python = "==3.12.*"
+dependencies = [
+  "cffi==2.1.1", "cryptography==51.0.1", "pycparser==3.12",
+  "rfc8785==0.1.4", "securesystemslib==1.6.0",
+]
+classifiers = ["Private :: Do Not Upload", "Operating System :: POSIX :: Linux"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["fixattest"]
+script-files = ["scripts/fixattest"]
+include-package-data = false
+
+[tool.setuptools.data-files]
+"share/fixattest" = ["requirements.lock", "bin/fixattest"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

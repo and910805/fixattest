@@ -1,0 +1,8 @@
+#!/bin/sh
+# Use the installer-selected environment. Keep isolation flags independent of wheel shebang rewriting.
+set -eu
+case "$0" in
+    */*) bindir=${0%/*} ;;
+    *) echo RUNTIME_ERROR >&2; exit 70 ;;
+esac
+exec "$bindir/python3" -I -B -S "$bindir/../share/fixattest/fixattest" "$@"

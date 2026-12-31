@@ -1,0 +1,19 @@
+"""Negative-only public-key fingerprints from earlier examples."""
+
+DEMO_KEYS = {
+    "synthetic": [
+        "fdcc7c2cf01657dfa4f48db40cb2d6dc42e230dee4f01b68c0a54394c622c5f5",
+        "1029a5b781505fe361cc561ed643a341b1377abd93f4e3d7c41def57d9aa26dd",
+        "87c425ae91452879cdb7f45e24ffce90574f700bc7ee642c07552e3379dc6429",
+    ],
+    "example": [
+        "b988e2bb011bc7106f149e13d9c22842e2534848a8dddb6df5acd342c07f637b",
+        "30f3cd4361b7bf4c51dc6d29eadb86bd02767cefe068abffe41dd2bc25a465f8",
+        "35f560941a426f6836000a09d0d370705da124f16a0a81087959290267a15cc1",
+        "5e39622370f6768b9d989064a19cfe735e4fb236721a11762cd29d4655bf6bbb",
+        "cd925d7a06147aa9555c84c1401cd679e6c6653a3a1d25c90ad47d358d7e5e2f",
+        "961bac6551a7338965c416d0c3a7c3b7b0e02aba4dff93c8d2f96e0879121cbe",
+        "87b6196924e8e423a7f45a1c51f2c9a7066e5951d78c29da6905fc4cd5d06de2",
+        "98a151da02e352ee40ff2e6ecb3a901a49f46ef34d1c70bd1aedf95b62016f6a",
+    ],
+}
